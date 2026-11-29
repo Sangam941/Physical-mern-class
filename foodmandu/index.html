@@ -12,6 +12,15 @@
       header {
         padding: 10px 70px;
       }
+
+      @media (max-width:500px) {
+        header{
+          padding: 10px 20px;
+        }
+        
+      }
+
+
       nav {
         display: flex;
         align-items: center;
@@ -45,7 +54,9 @@
       }
 
       form .input {
-        width: 500px;
+        width: min(500px,80vw);
+        /* width: 80vw; */
+        /* width: 500px; */
         height: 40px;
         padding: 0px 10px;
       }

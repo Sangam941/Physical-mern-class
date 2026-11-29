@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition in css</title>
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+
+            /* transform */
+            /* transform: rotate(120deg); */
+            /* transform: scale(1); */
+            /* transform:skew(80deg) ; */
+            /* transform: translate(0px, 100px); */
+            /* transition-property: all ;
+            /* transition-delay: 3s; */
+            /* transition-duration: 1s;
+            transition-timing-function: ease-in-out; */
+
+            transition:all 0.4s ease-in-out;
+            
+        }
+
+
+        .box:hover{
+            transform:scale(1.2)
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>
