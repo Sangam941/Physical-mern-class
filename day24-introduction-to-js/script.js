@@ -1,5 +1,5 @@
-console.log("hello world")
-console.log("this is first day of javascript")
+// console.log("hello world")
+// console.log("this is first day of javascript")
 
 // alert("this is from js!")
 
@@ -9,7 +9,7 @@ console.log("this is first day of javascript")
 // number, string, boolean, object, null, undefined
 
 // console.log(2)
-// console.log(typeof(2))
+// console.log(typeof("hello"))
 
 // console.log("hello")
 // console.log(typeof("hello"))
@@ -21,39 +21,59 @@ console.log("this is first day of javascript")
 // variables in js
 // variable is just like a container that can hold or store a value
 
-// let a = 10;
+// let a = "this is thelonig paragraph inside the javascript file and this is the day 2 of the js series!"
+
+// let fullName = "ram thapa"
+
+// console.log(fullName)
+
 // console.log(a)
 
-// initialization and declaration
-
-let b; //declaration
-b=30 //initialization
-
-// var, let , and const
-var c = 10;
-let d = 30;
-const e = 50
+// rules for declaring a variable
+// 1. varibale name should not start with any special characters. eg:$,%#@ etc.
+// 2. varibale names should not contains any keywords. eg: let, var, if, else, for, while, etc
+// 3. variable name can contians underscore(_).
+// 4. variable name should not contains any extra spaces. eg:full name
 
 
-c =20
+// initialization and decalration
 
-d=60
+// let a  // declaration
+// a = 10 //initialization
 
-// e=100
+// console.log(a)
 
-console.log("var ", c)
-console.log("let ",d)
-console.log("const ",e)
+// var, let, const
 
-// var and let helps to modify value.
-// but const doesn't allows to modify value
+var a = 10
+let b = 20
+const c = 30
 
-// var -> function scope
-// let, const -> block scope ->{}
-
-{
-    let a = 100
-    console.log(a)
-}
+a = 20
+b = 30
+// c = 40
 
 console.log(a)
+console.log(b)
+console.log(c)
+
+// const -> does not allow to change its value.
+
+// var -> functional scope
+//  let, const -> block scope {}
+
+let d = 100
+{
+    let d = 200
+   console.log("indside :", d) 
+}
+console.log("outside: ",d)
+
+function hello(){
+    var e=10
+    console.log("inside function: ",e)
+}
+
+hello()
+console.log("outside function: ",e)
+
