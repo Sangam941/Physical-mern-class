@@ -78,9 +78,9 @@
 // <=  greater than and is equal to
 // !=  not equal to
 
-console.log(2==="2")  // == checks the vlaue only but === checks the value and types also
-console.log(5<=5)
-console.log(5!=2)
+// console.log(2==="2")  // == checks the vlaue only but === checks the value and types also
+// console.log(5<=5)
+// console.log(5!=2)
 
 // 3. assignmnet operators
 // =
@@ -90,7 +90,49 @@ console.log(5!=2)
 // /=
 // %=
 
-let a = 5
-// a=a-2
-a/=2
+// let a = 5
+// // a=a-2
+// a/=2
+// console.log(a)
+
+
+// 4. logical operators
+// &&   Logical AND (if both conditions are true then it return true otherwise false)
+
+// ||   Logical OR  (if any of the conditions are true then it return true otherwise false)
+
+// !    Logical NOT (compliment i.e, true becomes false and false becomes true)
+
+
+// let a = 10
+// let b = 20
+
+// console.log(a==10 || b==0)
+// true || false
+// true
+
+// console.log(!false)
+
+// console.log(true || false)
+
+// 5. unary opertors
+// ++   increment
+// --   decrement
+// a++  post increment
+// ++a  pre increment
+// a--  post decrement
+// --a  pre decrement
+
+let a = 10
+
+// console.log(++a)  pre increment
+console.log(a++) //post increment
 console.log(a)
+
+let b = 20
+b++
+console.log(b)
+
+let x = 10
+let y = x++
+console.log(x,y)
